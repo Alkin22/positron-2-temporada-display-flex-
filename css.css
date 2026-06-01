@@ -1,0 +1,230 @@
+body{
+    margin: 0;
+
+}
+
+.central{
+    background-color: blueviolet;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.esquerda{
+    position: fixed;
+    background-color: white;
+    width: 22%;
+    height: 100%;
+    text-align: center;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+}
+
+.h2esquerda{
+    font-size: 30px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.textoEsq{
+    margin: 5px;
+    font-size: 16px ;
+    font-weight: 700;
+    color: rgb(70, 69, 69);
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+}
+
+
+
+.meio{
+    position: absolute;
+    background-color: bisque;
+    width: 38%;
+    height: 100%;
+    left: 22%;
+}
+
+.direita{
+    background-color: aliceblue;
+    width: 40%;
+    height: 100%;
+    position: absolute;
+    right: 0;
+    display: flex;
+    align-items: center;
+
+}
+
+.img1{
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-top: 4vh;
+}
+
+.form{
+    width: 210px;
+    height: 45px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.newsletter{
+    margin-top: 23vh;
+    position: relative;
+}
+
+.h3Direita{
+    font-family: "Montserrat", sans-serif;
+    color: rgb(51, 51, 51);
+    margin: 0px 0px 8px;
+}
+
+.planeIcon{
+    position: absolute;
+    width : 21px;
+    height : 21px;
+    right: 18px;
+    bottom: 10px;
+}
+
+.img2{
+    width: 742px;
+    height: 963px;
+}
+
+
+.louieTitle{
+    margin: 0px 0px 8px;
+    font-size: 67px;
+    font-family: "Montserrat", sans-serif;
+    color: #EDEDED;
+    position: absolute;
+    top: 21%;
+}
+
+
+.divTextDireita{
+   margin-left: 50px;
+   z-index: 2;
+  
+}
+
+.hello{
+    font-size: 22px;
+    font-family: "Montserrat", sans-serif;
+    color: #bfbfbf;
+    margin: 0px 0px 0px;
+}
+
+.textDireita{
+    font-size: 39px;
+    margin: 0px 0px 24px;
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.5;
+}
+
+.textphotoCor{
+    
+    color: #ccb78f;
+}
+
+.textDireita2{
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.9;
+    color: #999999;
+    font-family: "Montserrat", sans-serif;
+}
+
+.assinatura{
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-size: 40px;
+    font-weight: 200;
+}
+
+.iconsDireita{
+    display: flex;
+    justify-content:flex-start;
+    height: 20px;
+
+}
+
+.icons{
+    margin-right: 33px;
+}
+
+/* ! -------------------------------------------------segunda parte -----------------------------------------------------------*/
+
+
+.parteFotos{
+    margin-left: 22%;
+    font-family: "Montserrat", sans-serif;
+    padding: 75px 27px;
+
+    
+}
+
+.H2follow{
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin: 0px 0px 36px;
+    text-align: center;
+}
+
+
+.fotofoto{
+    width: 193px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.fotos{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+ 
+}
+
+/* ! -------------------------------------------------Rodapé-----------------------------------------------------------*/
+
+
+.rodapeCor{
+    margin-left: 22%;
+    background-color: #242423;
+    width : 78%;
+    height : 560px;
+    text-align: center;
+}
+
+.rodapeEnquadramento{
+    display: flex;
+}
+
+.H2quadradoFotos{
+    font-size: 16px;
+    color: #EDEDED;
+    letter-spacing: 2px;
+    margin: 0px 0px 40px;
+}
+
+.quadradoFotos{
+    font-family: "Montserrat", sans-serif;
+
+}
+
+.linhaFoto1{
+    display: flex;
+    flex-direction: row;
+    
+    justify-content: center;
+}
+
+
+.qfoto1{
+    width: 91px;
+    height: 100px;
+    object-fit: cover;
+}
